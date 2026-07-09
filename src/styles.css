@@ -1,0 +1,58 @@
+:root {
+  --background: #f8f3e9;
+  --foreground: #2f221b;
+  --primary: #2f221b;
+  --primary-foreground: #f8f3e9;
+  --border: #e5d8c1;
+  --gold: #d8b15a;
+  --gold-dark: #b47f2d;
+  --cream: #f5ebdb;
+  --burgundy: #7a2e2e;
+  --shadow-luxury: 0 20px 60px -20px rgba(180, 127, 45, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+  background: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
